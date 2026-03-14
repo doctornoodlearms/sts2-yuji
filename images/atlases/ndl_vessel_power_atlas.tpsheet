@@ -1,0 +1,26 @@
+{
+    "textures": [
+    {
+      "image": "ndl_vessel_power_atlas.png",
+      "size": {
+        "w": 4092,
+        "h": 744
+      },
+      "sprites": [
+        {
+          "filename": "black_spark_power.png",
+          "region": {
+            "x": 4,
+            "y": 4,
+            "w": 85,
+            "h": 85
+          },
+          "margin": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          }
+        }
+    ]}]
+}

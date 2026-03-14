@@ -1,0 +1,7 @@
+[gd_resource type="AtlasTexture" load_steps=2 format=3 uid="uid://lw0d87sd0uvc"]
+
+[ext_resource type="Texture2D" uid="uid://08asj6mqy70v" path="res://images/atlases/ndl_vessel_relic_outline_atlas.png" id="1_o8e8c"]
+
+[resource]
+atlas = ExtResource("1_o8e8c")
+region = Rect2(0, 0, 225, 224)
